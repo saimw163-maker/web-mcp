@@ -1,5 +1,7 @@
 # web-mcp
 
+[![CI](https://github.com/saimw163-maker/web-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/saimw163-maker/web-mcp/actions/workflows/ci.yml)
+
 A Model Context Protocol (MCP) server written in Kotlin (JVM) that exposes tools
 for working with [anekdot.ru](https://anekdot.ru) over
 [MCP](https://modelcontextprotocol.io).
